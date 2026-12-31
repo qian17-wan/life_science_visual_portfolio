@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0d10">
+<title>Portfolio — From Cellular Structures to Digital Worlds</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d10;--panel:#14181d;--panel2:#191e24;--ink:#eeeDE7;--muted:#9ba3aa;--line:#ffffff18;--accent:#9ac9c5;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans","Noto Sans TC",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7}a{color:inherit;text-decoration:none}button{font:inherit}.nav{position:fixed;z-index:20;top:0;left:0;right:0;height:76px;padding:0 clamp(22px,6vw,90px);display:flex;align-items:center;justify-content:space-between;background:#0b0d10bd;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.brand{font-family:var(--serif);font-size:19px;letter-spacing:.04em}.brand span{color:var(--accent)}.navlinks{display:flex;gap:30px;font-size:12px;letter-spacing:.08em;color:#c3c8c9}.navlinks a{transition:color .2s}.navlinks a:hover{color:var(--accent)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:7px 11px}.hero{min-height:88vh;padding:170px clamp(24px,10vw,150px) 100px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #9ac9c510;border-radius:50%;right:-120px;top:120px;box-shadow:0 0 0 70px #9ac9c506,0 0 0 140px #9ac9c503;pointer-events:none}.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:26px}.hero h1{font:400 clamp(42px,7vw,88px)/1.12 var(--serif);max-width:950px;letter-spacing:-.035em;margin:0}.hero h1 em{color:#a8c6c3;font-weight:400}.hero p{max-width:610px;color:#aeb5b8;font-size:15px;margin:30px 0 36px}.cta{display:inline-flex;align-items:center;gap:14px;width:max-content;border:1px solid #9ac9c577;padding:12px 19px;color:var(--accent);font-size:11px;letter-spacing:.12em;transition:.25s}.cta:hover{background:var(--accent);color:#0b0d10}.cta span{font-size:18px}.section{padding:90px clamp(22px,7vw,100px)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:34px;gap:20px}.kicker{color:var(--accent);font-size:10px;letter-spacing:.22em;text-transform:uppercase}.section h2{font:400 clamp(34px,4vw,52px)/1.2 var(--serif);margin:8px 0 0}.section-intro{color:var(--muted);font-size:13px;max-width:360px}.filters{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 28px}.filter{border:1px solid var(--line);background:transparent;color:#aeb5b8;padding:8px 15px;border-radius:30px;font-size:11px;cursor:pointer;transition:.2s}.filter:hover,.filter.active{border-color:var(--accent);color:var(--accent);background:#9ac9c510}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.work{position:relative;overflow:hidden;background:var(--panel);border:1px solid #ffffff0b;cursor:pointer;min-height:240px;isolation:isolate}.work[hidden]{display:none}.work img{display:block;width:100%;height:100%;min-height:260px;max-height:390px;object-fit:cover;transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .4s}.work:nth-child(3n+2) img{min-height:320px}.work:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#080b0edb,transparent 65%);opacity:0;transition:opacity .35s}.work:hover img{transform:scale(1.045);filter:brightness(.72)}.work:hover:after{opacity:1}.work-info{position:absolute;z-index:2;left:22px;right:18px;bottom:18px;transform:translateY(9px);opacity:0;transition:.35s}.work:hover .work-info,.work:focus-visible .work-info{transform:none;opacity:1}.work-title{font:400 22px var(--serif)}.work-tag{font-size:10px;letter-spacing:.13em;color:var(--accent);text-transform:uppercase;margin-top:4px}.work:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.about{background:linear-gradient(120deg,#11161a,#0b0d10 65%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(35px,8vw,120px);align-items:start}.about-copy{color:#b7bec0;font-size:14px;max-width:590px}.about-copy p{margin:0 0 17px}.about-note{border-left:1px solid var(--accent);padding:5px 0 5px 24px;color:#d5dad7;font:italic 22px/1.55 var(--serif)}.contact{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}.contact p{color:var(--muted);font-size:13px}.contact-links{display:flex;gap:12px;flex-wrap:wrap}.contact-links a{border:1px solid var(--line);padding:10px 16px;font-size:11px;color:#d5dad7;transition:.2s}.contact-links a:hover{border-color:var(--accent);color:var(--accent)}footer{padding:24px clamp(22px,7vw,100px);border-top:1px solid var(--line);font-size:10px;color:#707a80;display:flex;justify-content:space-between;letter-spacing:.08em}.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+.lightbox{position:fixed;inset:0;z-index:50;background:#050608f5;display:none;align-items:center;justify-content:center;padding:35px}.lightbox.open{display:flex}.lightbox-inner{width:min(1200px,100%);height:min(850px,100%);display:grid;grid-template-columns:minmax(0,1.65fr) minmax(250px,.75fr);gap:35px;align-items:center}.lightbox-visual{height:100%;min-height:0;display:flex;align-items:center;justify-content:center;position:relative}.lightbox-visual img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}.details{padding:25px 5px;max-height:100%;overflow:auto}.details .num{color:var(--accent);font-size:10px;letter-spacing:.2em}.details h3{font:400 32px/1.2 var(--serif);margin:12px 0}.details .category{color:var(--accent);font-size:10px;letter-spacing:.14em;text-transform:uppercase}.details dl{margin-top:30px}.details dt{color:#7e898e;font-size:10px;letter-spacing:.15em;text-transform:uppercase;margin:18px 0 4px}.details dd{margin:0;color:#c4cbcb;font-size:13px}.close,.arrow{position:absolute;border:1px solid #ffffff30;background:#111820;color:#e8ece9;cursor:pointer;width:42px;height:42px;display:grid;place-items:center;font-size:20px;transition:.2s}.close{top:22px;right:25px}.arrow:hover,.close:hover{border-color:var(--accent);color:var(--accent)}.arrow{top:50%;transform:translateY(-50%);z-index:2}.prev{left:18px}.next{right:18px}.lb-counter{color:#6e797e;font-size:10px;letter-spacing:.15em;margin-top:35px}
+@media(max-width:850px){.navlinks{gap:15px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lightbox-inner{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:10px}.lightbox-visual{min-height:45vh}.details{padding:5px 20px;max-height:34vh}.details dl{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;margin-top:12px}.details dt{margin-top:12px}.lb-counter{margin-top:10px}}
+@media(max-width:600px){.nav{height:66px}.menu{display:block}.navlinks{display:none;position:absolute;top:65px;left:0;right:0;background:#0b0d10f5;padding:18px 24px 22px;flex-direction:column;gap:16px;border-bottom:1px solid var(--line)}.navlinks.show{display:flex}.hero{min-height:80vh;padding-top:140px}.hero:after{right:-330px}.hero p{font-size:14px}.section{padding-top:68px;padding-bottom:68px}.section-head{display:block}.section-intro{margin-top:15px}.grid{grid-template-columns:1fr;gap:13px}.work img,.work:nth-child(3n+2) img{height:290px;min-height:0}.work-info{opacity:1;transform:none}.work:after{opacity:1}.about-grid{grid-template-columns:1fr;gap:30px}.about-note{font-size:19px}.lightbox{padding:15px}.lightbox-inner{height:100%;padding-top:35px}.lightbox-visual{min-height:38vh}.details{max-height:42vh;padding:0 10px}.details h3{font-size:27px}.details dl{display:block}.details dt{margin-top:11px}.arrow{width:34px;height:34px}.prev{left:5px}.next{right:5px}.close{top:10px;right:12px}footer{gap:10px;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">萬盈汘<span></span></a>
+  <button class="menu" id="menuBtn" aria-label="開啟導覽選單">Menu</button>
+  <nav class="navlinks" id="navlinks">
+    <a href="#works">ALL WORKS</a><a href="#works" data-jump="bio">BIO-IMAGING</a><a href="#works" data-jump="ai">AI VISUALS</a><a href="#about">ABOUT</a>
+  </nav>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="eyebrow reveal">Life Science × Visual Storytelling</div>
+  <h1 class="reveal">From Cellular Structures<br>to <em>Digital Worlds</em></h1>
+  <p class="reveal">以生命科學的觀察視角，探索微觀世界裡精密而真實的結構；再透過生成式 AI 與數位創作，將觀察轉化為另一種視覺敘事。</p>
+  <a class="cta reveal" href="#works">EXPLORE THE COLLECTION <span>↘</span></a>
+</section>
+<section class="section" id="works">
+  <div class="section-head reveal"><div><div class="kicker">Selected works / 作品選集</div><h2>Visual Archive</h2></div><p class="section-intro">從實驗觀察到虛擬建構，記錄形態、細節與想像之間的連結。</p></div>
+  <div class="filters reveal" aria-label="作品分類篩選">
+    <button class="filter active" data-filter="all">全部作品</button>
+    <button class="filter" data-filter="micro">顯微攝影</button>
+    <button class="filter" data-filter="specimen">標本</button>
+    <button class="filter" data-filter="character">AI 角色三視圖</button>
+    <button class="filter" data-filter="scene">AI 場景圖</button>
+  </div>
+  <div class="grid" id="gallery"></div>
+</section>
+<section class="section about" id="about">
+  <div class="section-head reveal"><div><div class="kicker">The observer / 關於創作者</div><h2>About Me</h2></div></div>
+  <div class="about-grid reveal">
+    <div class="about-copy"><p>我是一名生命科學系學生，喜歡從觀察與提問開始，理解生物系統如何透過細微結構展現複雜功能。</p><p>除了實驗與科學知識，我也投入 AI 影像生成及數位視覺創作。我關注如何把研究中的概念、角色設定與場景想像，轉化成清晰且具有敘事感的畫面。</p><p>這個作品集是兩種探索方式的交會點：一端是可被觀察、記錄與分析的自然世界；另一端是透過工具與想像持續延伸的數位世界。</p></div>
+    <div><div class="about-note">“Observe closely.<br>Understand deeply.<br>Reimagine visually.”</div><p style="color:#7f898d;font-size:11px;margin-top:20px">觀察細節，理解結構，重新想像視覺的可能。</p></div>
+  </div>
+</section>
+<section class="section contact" id="contact">
+  <div><div class="kicker">Get in touch</div><h2 style="font:400 36px var(--serif);margin:8px 0">Let's connect.</h2><p>歡迎交流生命科學、AI 應用與視覺創作。</p></div>
+  <div class="contact-links"><a href="mailto:lisa@glossary.com.tw">EMAIL ↗</a><a href="https://www.instagram.com/saltedfish11505/" target="_blank" rel="noopener">INSTAGRAM ↗</a><a href="https://www.linkedin.com/in/yingqian-wan-8a5514368/" target="_blank" rel="noopener">LINKEDIN ↗</a></div>
+</section>
+</main>
+<footer><span>© 2026 萬盈汘 — PORTFOLIO</span><span>SCIENCE · STRUCTURE · STORY</span></footer>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="作品大圖檢視">
+  <button class="close" id="closeLb" aria-label="關閉">×</button>
+  <div class="lightbox-inner">
+    <div class="lightbox-visual"><button class="arrow prev" id="prev" aria-label="上一張">‹</button><img id="lbImage" alt=""><button class="arrow next" id="next" aria-label="下一張">›</button></div>
+    <aside class="details"><div class="num" id="lbNum">01 / 08</div><h3 id="lbTitle"></h3><div class="category" id="lbCategory"></div><dl id="lbDetails"></dl><div class="lb-counter">USE ← → TO NAVIGATE · ESC TO CLOSE</div></aside>
+  </div>
+</div>
+<script>
+// ================================================================
+// 作品資料集中管理區：日後更新作品時，主要只需要修改這個陣列。
+// 每筆作品欄位說明：
+// id：唯一識別碼；title：作品標題；category：分類代碼；
+// categoryName：畫面顯示的分類名稱；image：圖片網址；
+// alt：圖片替代文字；type：bio（生科）或 ai（AI視覺）；
+// fields：燈箱圖說欄位。可依作品類型調整欄位名稱與內容。
+// 建議將自己的圖片放在 images/ 資料夾，再把 image 改成例如 "images/my-work-01.jpg"。
+// ================================================================
+const works = [
+ {id:1,title:"Cellular Landscape I",category:"micro",categoryName:"顯微攝影 / MICROSCOPY",type:"bio",image:"images/1.jpg",alt:"抽象微觀細胞紋理示意",fields:[["樣本名稱","細胞結構示意影像（請替換為實際樣本）"],["拍攝工具與倍率","光學顯微鏡｜400X（範例資料）"],["觀察筆記","留意細胞邊界、局部紋理與不同區域的明暗差異。請以實際觀察紀錄替換。"]]},
+ {id:2,title:"Microscopic Forms II",category:"micro",categoryName:"顯微攝影 / MICROSCOPY",type:"bio",image:"images/2.jpg",alt:"微觀生物組織影像示意",fields:[["樣本名稱","組織切片示意（請替換）"],["拍攝工具與倍率","複式光學顯微鏡｜100X（範例資料）"],["觀察筆記","記錄組織排列、形態差異與可辨識的結構特徵。"]]},
+ {id:3,title:"Microscopic Forms III",category:"micro",categoryName:"顯微攝影 / MICROSCOPY",type:"bio",image:"images/3.jpg",alt:"微觀生物組織影像示意",fields:[["樣本名稱","組織切片示意（請替換）"],["拍攝工具與倍率","複式光學顯微鏡｜100X（範例資料）"],["觀察筆記","記錄組織排列、形態差異與可辨識的結構特徵。"]]},
+ {id:4,title:"Microscopic Forms IV",category:"micro",categoryName:"顯微攝影 / MICROSCOPY",type:"bio",image:"images/4.jpg",alt:"微觀生物組織影像示意",fields:[["樣本名稱","組織切片示意（請替換）"],["拍攝工具與倍率","複式光學顯微鏡｜100X（範例資料）"],["觀察筆記","記錄組織排列、形態差異與可辨識的結構特徵。"]]},
+ {id:5,title:"Microscopic Forms V",category:"micro",categoryName:"顯微攝影 / MICROSCOPY",type:"bio",image:"images/5.jpg",alt:"微觀生物組織影像示意",fields:[["樣本名稱","組織切片示意（請替換）"],["拍攝工具與倍率","複式光學顯微鏡｜100X（範例資料）"],["觀察筆記","記錄組織排列、形態差異與可辨識的結構特徵。"]]},
+ {id:6,title:"Anatomical Study",category:"specimen",categoryName:"標本 / SPECIMEN",type:"bio",image:"images/6.jpg",alt:"自然史展品與骨骼研究氛圍示意",fields:[["樣本名稱","骨骼標本（請填入物種或標本名稱）"],["拍攝工具","數位相機／手機（請填入實際設備）"],["觀察筆記","可描述骨骼排列、關節連接與形態特徵；避免將示意圖當成正式標本紀錄。"]]},
+ {id:7,title:"Skeletal Details",category:"specimen",categoryName:"標本 / SPECIMEN",type:"bio",image:"images/7.jpg",alt:"科學研究場景示意",fields:[["樣本名稱","骨骼局部結構（請替換）"],["拍攝工具","請填入拍攝設備與設定"],["觀察筆記","聚焦局部構造、比例關係與可能的功能意義。"]]},
+ {id:8,title:"Anatomical Study",category:"specimen",categoryName:"標本 / SPECIMEN",type:"bio",image:"images/8.jpg",alt:"自然史展品與骨骼研究氛圍示意",fields:[["樣本名稱","骨骼標本（請填入物種或標本名稱）"],["拍攝工具","數位相機／手機（請填入實際設備）"],["觀察筆記","可描述骨骼排列、關節連接與形態特徵；避免將示意圖當成正式標本紀錄。"]]},
+ {id:9,title:"Anatomical Study",category:"specimen",categoryName:"標本 / SPECIMEN",type:"bio",image:"images/9.jpg",alt:"自然史展品與骨骼研究氛圍示意",fields:[["樣本名稱","骨骼標本（請填入物種或標本名稱）"],["拍攝工具","數位相機／手機（請填入實際設備）"],["觀察筆記","可描述骨骼排列、關節連接與形態特徵；避免將示意圖當成正式標本紀錄。"]]},
+ {id:10,title:"Anatomical Study",category:"specimen",categoryName:"標本 / SPECIMEN",type:"bio",image:"images/10.jpg",alt:"自然史展品與骨骼研究氛圍示意",fields:[["樣本名稱","骨骼標本（請填入物種或標本名稱）"],["拍攝工具","數位相機／手機（請填入實際設備）"],["觀察筆記","可描述骨骼排列、關節連接與形態特徵；避免將示意圖當成正式標本紀錄。"]]},
+ {id:11,title:"Character Design — A",category:"character",categoryName:"AI 角色三視圖 / CHARACTER",type:"ai",image:"images/11.jpg",alt:"未來感數位角色概念示意",fields:[["短劇專案","專案名稱（請替換）"],["角色設定概念","角色三視圖：正面、側面與背面，統一服裝輪廓與配件細節。"],["視覺語言","以一致光源、乾淨背景及固定比例呈現角色設定。"],["使用工具","請填入實際使用的生成式 AI 與後製工具。"]]},
+ {id:12,title:"Character Design — B",category:"character",categoryName:"AI 角色三視圖 / CHARACTER",type:"ai",image:"images/12.jpg",alt:"生成式抽象數位藝術示意",fields:[["短劇專案","專案名稱（請替換）"],["角色設定概念","角色造型與材質設定；此處請換成實際三視圖作品。"],["視覺語言","以輪廓、材質與色彩建立角色辨識度。"],["使用工具","請填入實際使用工具。"]]},
+ {id:13,title:"World Building — 01",category:"scene",categoryName:"AI 場景圖 / AI SCENE",type:"ai",image:"images/13.jpg",alt:"電影感夜間場景示意",fields:[["短劇專案","專案名稱（請替換）"],["場景設定概念","以環境光與遠近景層次建立敘事空間。"],["鏡頭語言","廣角遠景、主體留白與景深層次（範例）。"],["使用工具","請填入實際使用工具。"]]},
+ {id:14,title:"World Building — 02",category:"scene",categoryName:"AI 場景圖 / AI SCENE",type:"ai",image:"images/14.jpg",alt:"山景電影場景示意",fields:[["短劇專案","專案名稱（請替換）"],["場景設定概念","透過自然光、空間尺度與色彩氛圍塑造世界觀。"],["鏡頭語言","遠景構圖與環境敘事（範例）。"],["使用工具","請填入實際使用工具。"]]}
+];
+
+const gallery=document.getElementById('gallery');
+let visibleWorks=[...works],current=0;
+function renderGallery(items=works){
+ gallery.innerHTML='';
+ items.forEach(w=>{
+  const card=document.createElement('button');card.className='work';card.type='button';card.setAttribute('aria-label',`檢視作品：${w.title}`);
+  card.innerHTML=`<img src="${w.image}" alt="${w.alt}" loading="lazy"><span class="work-info"><span class="work-title">${w.title}</span><span class="work-tag">${w.categoryName}</span></span>`;
+  card.addEventListener('click',()=>openLightbox(w.id));gallery.appendChild(card);
+ });
+}
+renderGallery();
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+ const key=btn.dataset.filter;visibleWorks=key==='all'?[...works]:works.filter(w=>w.category===key);renderGallery(visibleWorks);
+}));
+document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',()=>{
+ const key=a.dataset.jump;document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.filter===key));visibleWorks=works.filter(w=>w.category===(key==='bio'?'micro':'character')||w.category===(key==='bio'?'specimen':'scene'));renderGallery(visibleWorks);
+}));
+const lb=document.getElementById('lightbox'),lbImage=document.getElementById('lbImage');
+function openLightbox(id){current=visibleWorks.findIndex(w=>w.id===id);if(current<0)current=0;showWork();lb.classList.add('open');document.body.style.overflow='hidden';document.getElementById('closeLb').focus()}
+function showWork(){const w=visibleWorks[current];if(!w)return;lbImage.src=w.image;lbImage.alt=w.alt;document.getElementById('lbNum').textContent=`${String(current+1).padStart(2,'0')} / ${String(visibleWorks.length).padStart(2,'0')}`;document.getElementById('lbTitle').textContent=w.title;document.getElementById('lbCategory').textContent=w.categoryName;document.getElementById('lbDetails').innerHTML=w.fields.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}
+function move(n){current=(current+n+visibleWorks.length)%visibleWorks.length;showWork()}
+function closeLightbox(){lb.classList.remove('open');document.body.style.overflow=''}
+document.getElementById('prev').addEventListener('click',()=>move(-1));document.getElementById('next').addEventListener('click',()=>move(1));document.getElementById('closeLb').addEventListener('click',closeLightbox);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLightbox()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLightbox();if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1)});
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('show'));
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('show')));
+</script>
+</body>
+</html>
